@@ -1,0 +1,17 @@
+PROBLEM 2 - INPUT / PROCESS / OUTPUT
+
+INPUT: Room length, width, height
+PROCESS: Wall area = 2*length*height + 2*width*height; gallons = area/50; bonus ceiling = length*width
+OUTPUT: Wall gallons and bonus ceiling/floor gallons
+
+PSEUDOCODE
+Ask user whether to enter a record (Yes or No).
+WHILE answer is Yes:
+    Ask for required input values.
+    Pass the values to a function.
+    Function selects the applicable rate or formula and returns the result.
+    Display the result.
+    Add values to running totals where required.
+    Ask whether to enter another record.
+END WHILE
+Display final totals where required.

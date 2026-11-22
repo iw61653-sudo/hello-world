@@ -1,0 +1,17 @@
+PROBLEM 4 - INPUT / PROCESS / OUTPUT
+
+INPUT: Last name, miles from downtown Chicago
+PROCESS: Determine fare by miles bracket; accumulate ticket prices
+OUTPUT: Ticket price and sum of tickets
+
+PSEUDOCODE
+Ask user whether to enter a record (Yes or No).
+WHILE answer is Yes:
+    Ask for required input values.
+    Pass the values to a function.
+    Function selects the applicable rate or formula and returns the result.
+    Display the result.
+    Add values to running totals where required.
+    Ask whether to enter another record.
+END WHILE
+Display final totals where required.

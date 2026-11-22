@@ -1,0 +1,17 @@
+PROBLEM 1 - INPUT / PROCESS / OUTPUT
+
+INPUT: Last name, month, sales
+PROCESS: Determine month forecast rate; forecast = sales * (1 + rate)
+OUTPUT: Next-month sales forecast
+
+PSEUDOCODE
+Ask user whether to enter a record (Yes or No).
+WHILE answer is Yes:
+    Ask for required input values.
+    Pass the values to a function.
+    Function selects the applicable rate or formula and returns the result.
+    Display the result.
+    Add values to running totals where required.
+    Ask whether to enter another record.
+END WHILE
+Display final totals where required.
