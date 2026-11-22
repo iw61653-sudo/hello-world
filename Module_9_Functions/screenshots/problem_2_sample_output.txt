@@ -1,0 +1,4 @@
+$ python problem_2_batting_average.py
+Enter player last name (or Q to quit): Enter number of hits: Enter number of at bats: Player: Smith | Batting average: 0.300
+Enter player last name (or Q to quit): Enter number of hits: Enter number of at bats: Player: Jones | Batting average: 0.000
+Enter player last name (or Q to quit): Number of players entered: 2

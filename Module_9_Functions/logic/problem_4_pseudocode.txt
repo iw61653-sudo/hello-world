@@ -1,0 +1,13 @@
+START
+Set total gross pay to zero
+Repeat: ask for employee last name or Q to stop
+If Q, exit loop
+Read job code and hours
+Call determine_pay_rate(job_code)
+Function returns 25 for L, 30 for A, 50 for J
+If hours > 40, pay first 40 at normal rate and extra hours at 1.5 times rate
+Otherwise pay all hours at normal rate
+Display employee name and gross pay
+Add gross pay to running total
+After loop, display total gross pay
+END

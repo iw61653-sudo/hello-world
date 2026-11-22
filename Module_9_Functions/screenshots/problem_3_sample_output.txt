@@ -1,0 +1,4 @@
+$ python problem_3_miles_per_gallon.py
+Enter destination city (or Q to quit): Enter miles traveled: Enter gallons used: Destination: Chicago | Miles: 120.0 | MPG: 30.00
+Enter destination city (or Q to quit): Enter miles traveled: Enter gallons used: Destination: Milwaukee | Miles: 80.0 | MPG: 32.00
+Enter destination city (or Q to quit): Number of trips entered: 2

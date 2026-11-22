@@ -1,0 +1,11 @@
+START
+Set total tuition to zero
+Repeat: ask for student last name or Q to stop
+If Q, exit loop
+Read credit hours and district code
+Call compute_tuition(credit_hours, district_code)
+Function returns credit hours times 250 for I or times 550 for O
+Display student name and tuition owed
+Add tuition to running total
+After loop, display total tuition
+END

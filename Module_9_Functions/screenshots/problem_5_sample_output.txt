@@ -1,0 +1,4 @@
+$ python problem_5_tuition.py
+Enter student last name (or Q to quit): Enter credit hours: Enter district code (I or O): Student: Smith | Tuition owed: $3,000.00
+Enter student last name (or Q to quit): Enter credit hours: Enter district code (I or O): Student: Jones | Tuition owed: $4,950.00
+Enter student last name (or Q to quit): Total tuition owed: $7,950.00

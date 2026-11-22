@@ -1,0 +1,11 @@
+START
+Set total extended price to zero
+Repeat: ask for quantity or Q to stop
+If Q, exit loop
+Read unit price
+Call compute_extended_price(quantity, price)
+Function multiplies quantity by price; if result > 10000, apply 10% discount; return result
+Display quantity, price, extended price
+Add extended price to running total
+After loop, display running total
+END

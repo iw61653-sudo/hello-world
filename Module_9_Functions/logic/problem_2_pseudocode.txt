@@ -1,0 +1,11 @@
+START
+Set player count to zero
+Repeat: ask for last name or Q to stop
+If Q, exit loop
+Read hits and at bats
+Call compute_batting_average(hits, at_bats)
+Function returns hits / at bats (or 0 if at bats is 0)
+Display last name and batting average
+Increase player count
+After loop, display player count
+END

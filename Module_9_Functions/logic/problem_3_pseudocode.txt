@@ -1,0 +1,11 @@
+START
+Set trip count to zero
+Repeat: ask for destination or Q to stop
+If Q, exit loop
+Read miles traveled and gallons used
+Call compute_mpg(miles, gallons)
+Function returns miles / gallons
+Display destination, miles and MPG
+Increase trip count
+After loop, display trip count
+END

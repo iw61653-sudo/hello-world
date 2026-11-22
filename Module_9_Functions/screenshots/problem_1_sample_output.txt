@@ -1,0 +1,4 @@
+$ python problem_1_extended_price.py
+Enter quantity (or Q to quit): Enter unit price: Quantity: 2 | Unit price: $100.00 | Extended price: $200.00
+Enter quantity (or Q to quit): Enter unit price: Quantity: 3 | Unit price: $4,000.00 | Extended price: $10,800.00
+Enter quantity (or Q to quit): Total extended price for all items: $11,000.00

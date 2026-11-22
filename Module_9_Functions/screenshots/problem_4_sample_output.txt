@@ -1,0 +1,4 @@
+$ python problem_4_gross_pay.py
+Enter employee last name (or Q to quit): Enter job code (L, A, or J): Enter hours worked: Employee: Smith | Gross pay: $1,187.50
+Enter employee last name (or Q to quit): Enter job code (L, A, or J): Enter hours worked: Employee: Jones | Gross pay: $2,000.00
+Enter employee last name (or Q to quit): Total gross pay for all employees: $3,187.50
