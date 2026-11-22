@@ -1,0 +1,10 @@
+Problem 4 - IPO / Logic
+
+INPUT
+Bowler last name, three game scores, handicap
+
+PROCESS
+Add scores and divide by three for average. Add the per-game handicap to average. Return both averages.
+
+OUTPUT
+Bowler last name, average score, average with handicap

@@ -1,0 +1,6 @@
+$ python3 M11_P4_bowling.py
+Enter bowler's last name: Enter game 1 score: Enter game 2 score: Enter game 3 score: Enter handicap per game: Bowler: Patel
+Average score: 160.00
+Average with handicap: 180.00
+
+[Sample inputs, in order: Patel, 150, 160, 170, 20]

@@ -1,0 +1,10 @@
+Problem 2 - IPO / Logic
+
+INPUT
+Student last name, three exam scores
+
+PROCESS
+Add the three scores for total points. Divide total points by three for average. Return both values.
+
+OUTPUT
+Student last name, total points, average

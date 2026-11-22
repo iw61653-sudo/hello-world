@@ -1,0 +1,10 @@
+Problem 1 - IPO / Logic
+
+INPUT
+Quantity, unit price, discount rate
+
+PROCESS
+Multiply quantity by price to get subtotal. Multiply subtotal by discount rate for discount amount. Subtract discount amount from subtotal. Return both values.
+
+OUTPUT
+Quantity, unit price, discount amount, discounted price

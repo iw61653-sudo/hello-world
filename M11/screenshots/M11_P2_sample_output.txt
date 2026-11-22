@@ -1,0 +1,6 @@
+$ python3 M11_P2_exam_scores.py
+Enter student's last name: Enter first exam score: Enter second exam score: Enter third exam score: Student: Garcia
+Total points: 270.00
+Average exam score: 90.00
+
+[Sample inputs, in order: Garcia, 80, 90, 100]

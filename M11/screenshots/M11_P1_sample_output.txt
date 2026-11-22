@@ -1,0 +1,7 @@
+$ python3 M11_P1_discount.py
+Enter quantity: Enter unit price: Enter discount rate (example: 0.10 for 10%): Quantity: 3
+Unit price: $50.00
+Discount amount: $15.00
+Discounted price: $135.00
+
+[Sample inputs, in order: 3, 50, 0.10]

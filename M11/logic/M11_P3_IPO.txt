@@ -1,0 +1,10 @@
+Problem 3 - IPO / Logic
+
+INPUT
+Salesperson last name, sales
+
+PROCESS
+If sales are greater than $100,000, commission is sales times 0.10; otherwise times 0.05. Next-year target is sales times 0.05, following the assignment wording. Return both.
+
+OUTPUT
+Salesperson last name, commission, next-year target

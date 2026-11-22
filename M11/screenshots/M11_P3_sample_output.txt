@@ -1,0 +1,6 @@
+$ python3 M11_P3_sales_report.py
+Enter salesperson's last name: Enter sales amount: Salesperson: Lee
+Commission: $12000.00
+Next year's target (5% of sales): $6000.00
+
+[Sample inputs, in order: Lee, 120000]
