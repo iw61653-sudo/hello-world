@@ -1,0 +1,3 @@
+Problem 2 - Logic
+
+Create parallel lists of names and scores. Use the same index for both lists. Display pairs forward and backward using loops.

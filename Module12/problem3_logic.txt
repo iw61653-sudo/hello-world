@@ -1,0 +1,3 @@
+Problem 3 - Logic
+
+Read names and integer scores from the file into parallel lists. Display both orders. Initialize highest to 0 and lowest to 999. Compare each score and update the corresponding value and index. Display the names and extreme scores.

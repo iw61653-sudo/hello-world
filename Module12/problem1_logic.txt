@@ -1,0 +1,3 @@
+Problem 1 - Logic
+
+Create a list of ten last names. Loop from index 0 to the last index to display names. Loop backward from the last index to 0 to display reverse order.

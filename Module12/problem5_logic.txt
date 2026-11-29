@@ -1,0 +1,3 @@
+Problem 5 - Logic
+
+Repeat problem 4. If the search loop finishes without a match, print Name not found. Continue prompting until quit.
