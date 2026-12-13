@@ -1,0 +1,10 @@
+Employee: John Smith
+Salary: $50,000.00
+Bonus rate: 10.00%
+Employee bonus: $5,000.00
+----------------------------------------
+Employee: John Smith
+Salary: $50,000.00
+Bonus rate: 20.00%
+Employee bonus: $10,000.00
+----------------------------------------

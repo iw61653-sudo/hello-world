@@ -1,0 +1,14 @@
+START
+Create Employee object for John Smith with salary of $50,000.
+Open graphical input dialog for bonus percentage.
+If canceled, close the program.
+Convert percentage to decimal by dividing by 100.
+Calculate bonus by multiplying salary by decimal rate.
+Format name, salary, rate and bonus with appropriate decimal places.
+Print results to Python Shell.
+Open EmployeeResults.txt in append mode (creates file if missing).
+Write results and a separator to the file.
+Close file.
+Display results in a graphical message window.
+Close the window and end the program.
+END
