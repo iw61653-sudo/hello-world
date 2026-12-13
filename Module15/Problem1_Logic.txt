@@ -1,0 +1,11 @@
+START
+Define Employee class using Module 14 code.
+Store first name, last name and salary.
+Compute employee bonus = salary * bonus rate.
+Define Manager class that inherits Employee.
+Compute long term bonus = salary * 0.40.
+Create two Employee objects and two Manager objects.
+Input bonus rate as a percentage and divide by 100.
+For each object, display name, salary, bonus rate and employee bonus.
+If the object is a Manager, also display long term bonus.
+END

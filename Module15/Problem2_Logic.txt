@@ -1,0 +1,14 @@
+START
+Define Car class with make, model and sticker price methods.
+Compute discount price = sticker price * 0.90.
+Define Sportcar class that inherits Car.
+SportWheels: return 1000 if Y, otherwise 0.
+SportEngine: return 3000 if Y, otherwise 0.
+SportInterior: return 2000 if Y, otherwise 0.
+Compute updated price = discount price + selected option prices.
+Create two Car objects and two Sportcar objects.
+Display make, model, sticker price and discount price for each Car.
+For each Sportcar, display the same information.
+Test all eight combinations of Y and N for the three options.
+Display the options and updated price for each combination.
+END
