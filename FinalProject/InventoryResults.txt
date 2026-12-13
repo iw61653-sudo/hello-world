@@ -1,0 +1,5 @@
+IT EQUIPMENT INVENTORY
+No.  Equipment                 Qty      Unit price           Value
+------------------------------------------------------------------
+1    laptop                      5          800.00        4,000.00
+Total inventory value: $4,000.00

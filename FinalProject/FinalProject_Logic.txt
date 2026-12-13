@@ -1,0 +1,42 @@
+CIS106 FINAL PROJECT - IT EQUIPMENT INVENTORY MANAGER
+
+Application explanation
+This program helps a user keep track of computers and other IT equipment. The user enters equipment names, quantities and prices. The program calculates the value of each record and the total inventory value. Users can remove records, view the inventory and save a report to a text file.
+
+Application framework / pseudocode
+START main
+  Initialize an empty inventory list
+  REPEAT
+    Display menu and read choice
+    IF choice is 1: read name, quantity and price; validate; add dictionary to list
+    ELSE IF choice is 2: display records; validate item number; remove record
+    ELSE IF choice is 3: display report
+    ELSE IF choice is 4: write report to InventoryResults.txt
+    ELSE IF choice is 5: exit loop
+    ELSE: display invalid option message
+  END REPEAT
+END
+
+Report logic
+  Initialize total to zero
+  FOR each record in inventory
+    Calculate value = quantity * unit price
+    Add value to total
+    Format and display record with two decimal places
+  END FOR
+  Display total
+
+Function documentation
+main: initializes data and controls the application loop.
+menu: displays choices and returns user input.
+add_item: validates and stores equipment in a dictionary.
+delete_item: removes a selected record from the list.
+build_report: retrieves records, calculates values and formats output.
+view_items: displays the report.
+save_items: writes the report to a text file and handles file errors.
+
+Data and design
+A list holds dictionaries containing equipment name, quantity and unit price.
+The menu uses if/elif/else and a while loop; the report uses a for loop.
+Inventory is held in memory for the current session. Saving creates or replaces
+InventoryResults.txt with the current report; it does not reload old records.
